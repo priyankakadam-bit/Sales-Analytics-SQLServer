@@ -1,7 +1,5 @@
 /* =============================================================================
    06_advanced_analysis.sql
-   New analyses: growth, RFM segments, cohort retention, market basket,
-   Pareto 80/20, churn, cancellations, payment behaviour, new vs returning.
    ============================================================================= */
 USE SalesDB;
 GO
