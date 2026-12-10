@@ -108,14 +108,6 @@ Run the scripts in `sql/` in order:
 | `07_stored_procedures.sql` | Parameterised reports |
 | `08_data_quality_checks.sql` | 8 checks - all should return **OK** |
 
-Or open `run_all.sql`, switch on **Query → SQLCMD Mode**, set the folder path at the top and press F5.
-
-Example reports:
-```sql
-EXEC dbo.usp_SalesSummary  @StartDate = '2025-01-01', @EndDate = '2025-12-31';
-EXEC dbo.usp_TopCustomers  @TopN = 5, @Country = N'France';
-EXEC dbo.usp_CustomerProfile @CustomerID = 42;
-```
 
 ---
 
