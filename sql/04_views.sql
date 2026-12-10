@@ -1,17 +1,9 @@
 /* =============================================================================
    04_views.sql
-   Reusable views - also the tables to load into Power BI.
-
-   Revenue rule used everywhere: only COMPLETED orders count as revenue.
-   (Payments exist only for completed orders, so Payments.Amount and the
-    OrderItems totals of completed orders always give the same number.)
-
-   Every CREATE VIEW needs its own batch, hence the GO lines.
    ============================================================================= */
 USE SalesDB;
 GO
 
-/* One row per order - the main fact table for Power BI */
 CREATE OR ALTER VIEW dbo.vw_OrderSummary AS
 SELECT o.OrderID,
        o.CustomerID,
