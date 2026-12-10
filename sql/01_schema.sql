@@ -56,7 +56,7 @@ CREATE TABLE dbo.Payments (
         CONSTRAINT CK_Payments_Method CHECK (Method IN ('Credit Card', 'PayPal', 'Bank Transfer'))
 );
 
--- Calendar table for Power BI time intelligence (filled in 02_sample_data.sql)
+-- Calendar table for Tableau time intelligence (filled in 02_sample_data.sql)
 CREATE TABLE dbo.DimDate (
     [Date]      DATE        NOT NULL CONSTRAINT PK_DimDate PRIMARY KEY,
     [Year]      INT         NOT NULL,
