@@ -1,21 +1,7 @@
 /* =============================================================================
    02_sample_data.sql
    Generates two years (2024-2025) of realistic sales data for an online shop.
-
-   Fixes compared to the first version:
-   * Set-based inserts instead of WHILE loops (seconds instead of minutes), and
-     no repeated DECLARE @i in one batch (that raised an error).
-   * Every random value is created with NEWID() *per row* and stored in a temp
-     table first (ABS(CHECKSUM(NEWID()) % n) gives 0..n-1). RAND() without a seed returns the SAME value for every row of
-     an INSERT ... SELECT, and calling it twice in one CASE gave a skewed
-     70 / 25.5 / 4.5 country split instead of the intended one.
-   * Customers only order after they signed up, every order has items,
-     UnitPrice comes from the product's list price (with occasional discounts),
-     and only completed orders get a payment.
-   * Built-in patterns to discover: a growing customer base, a Q4 sales peak,
-     loyal repeat buyers, popular products, and products bought together.
-
-   ============================================================================= */
+============================================================================= */
 USE SalesDB;
 GO
 
