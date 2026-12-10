@@ -1,10 +1,5 @@
 /* =============================================================================
    05_analysis_queries.sql
-   The original 8 business questions, corrected:
-   * only COMPLETED orders count as revenue (before, product/category/AOV
-     included cancelled orders, so totals did not match Payments)
-   * customers are grouped by CustomerID (names are not unique)
-   * DATEFROMPARTS instead of FORMAT (FORMAT is slow on big tables)
    ============================================================================= */
 USE SalesDB;
 GO
