@@ -6,14 +6,6 @@
 USE SalesDB;
 GO
 
-DROP TABLE IF EXISTS dbo.Payments;
-DROP TABLE IF EXISTS dbo.OrderItems;
-DROP TABLE IF EXISTS dbo.Orders;
-DROP TABLE IF EXISTS dbo.Products;
-DROP TABLE IF EXISTS dbo.Customers;
-DROP TABLE IF EXISTS dbo.DimDate;
-GO
-
 CREATE TABLE dbo.Customers (
     CustomerID  INT IDENTITY(1,1) CONSTRAINT PK_Customers PRIMARY KEY,
     FullName    NVARCHAR(100) NOT NULL,
