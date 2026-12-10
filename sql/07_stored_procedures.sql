@@ -1,11 +1,5 @@
 /* =============================================================================
    07_stored_procedures.sql
-   Parameterised reports.
-
-   Examples:
-     EXEC dbo.usp_SalesSummary @StartDate = '2025-01-01', @EndDate = '2025-12-31';
-     EXEC dbo.usp_TopCustomers @TopN = 5, @Country = N'France';
-     EXEC dbo.usp_CustomerProfile @CustomerID = 42;
    ============================================================================= */
 USE SalesDB;
 GO
