@@ -154,11 +154,6 @@ Pages:
 
 ---
 
-## 9. Performance
-See [`docs/performance_tuning.md`](docs/performance_tuning.md) for the indexes and how their effect was measured.
-
----
-
 ## 10. Skills Demonstrated
 Relational modelling and constraints · set-based T-SQL data generation · joins and aggregation ·
 CTEs · window functions (`LAG`, `RANK`, `NTILE`, running totals, moving averages) ·
