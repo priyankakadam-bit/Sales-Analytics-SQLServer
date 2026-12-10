@@ -1,7 +1,7 @@
 /* =============================================================================
    01_schema.sql
    Tables with keys, NOT NULL rules and CHECK constraints so bad data
-   cannot get in. Safe to re-run: drops the tables first (child tables first).
+   cannot get in. 
    ============================================================================= */
 USE SalesDB;
 GO
